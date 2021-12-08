@@ -1,4 +1,4 @@
-# Response and predictors basic check
+# Understanding Response and Predictors
 # Feature Importance
 ## Random Forest
 ## Difference with Mean of Response
