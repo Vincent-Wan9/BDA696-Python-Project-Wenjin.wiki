@@ -14,4 +14,6 @@ The above data was split into 70% training and 30% testing. Below is the techniq
 5. Decision Tree (DT)
 6. K-Nearest Neighbors (KNN)
 
+# Principal Component Analysis
+
 # Model Performance Comparation 
