@@ -14,11 +14,11 @@ Due to the limited number of features existed in the database, I calculate some 
 * Take difference between home team and away team
 * Rolling over last 60 days and 200 days separately (so two versions of dataset to try)
 * Any missing value?
-** “Home_Run” and “Strikeout” (replace it with the mean)
+  * “Home_Run” and “Strikeout” (replace it with the mean)
 
 
-*Lose some observations during table joining
-10913 observations from 200-day
-10852 observations from 60-day
-16188 observations from original
+* Lose some observations during table joining
+  10913 observations from 200-day
+  10852 observations from 60-day
+  16188 observations from original
 
