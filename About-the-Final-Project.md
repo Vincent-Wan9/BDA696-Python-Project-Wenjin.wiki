@@ -10,7 +10,7 @@ The major tables used in this project are
 3. "team_pitching_counts" (similar to "team_batting_counts")
 
 
-In this project, I try to predict if the home team will win a given game. So this is a binary classification problem. The predictors will be generated and extracted from baseball database using SQL. After cleaning the data, six ML models are used to 
+In this project, I try to predict if the home team will win a given game. So this is a binary classification problem. The predictors will be generated and extracted from baseball database using SQL. After cleaning the data, it fits into ML models.
 
  
 
