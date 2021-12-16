@@ -64,3 +64,5 @@ Due to the limited number of features existed in the database, I calculate some 
 | p_pitchesThrown_diff | pitchesThrown | the number of pitches thrown by a pitcher in a game. |
 | p_day_diff | avg_DaysSinceLastPitch | the average days since last pitch |
 | p_WHIP_diff | Walks plus hits per inning pitched | a sabermetric measurement of the number of baserunners a pitcher has allowed per inning pitched. |
+
+Please refer to [https://en.wikipedia.org/wiki/Baseball_statistics](baseball statistic) to more detail
