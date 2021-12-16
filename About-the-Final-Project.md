@@ -1,8 +1,6 @@
 # Introduction
 
-
-
-The baseball database has 31 tables which contain information about the 2007-2012 Major League Baseball (MLB) seasons.
+In this report, I used a baseball database which is downloaded from BDA 696 lecture. The baseball database has 31 tables containing data of Major League Baseball (MLB) seasons from 2007 to 2012.
  
 The major tables used in this project are 
 1. "game" consists of game_id, local_date, etc
