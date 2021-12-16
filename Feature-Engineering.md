@@ -65,4 +65,4 @@ Due to the limited number of features existed in the database, I calculate some 
 | p_day_diff | avg_DaysSinceLastPitch | the average days since last pitch |
 | p_WHIP_diff | Walks plus hits per inning pitched | a sabermetric measurement of the number of baserunners a pitcher has allowed per inning pitched. |
 
-Please refer to [baseball statistic](https://en.wikipedia.org/wiki/Baseball_statistics) for more detail explanation
+Please refer to [baseball statistic](https://en.wikipedia.org/wiki/Baseball_statistics) for more detailed explanation
