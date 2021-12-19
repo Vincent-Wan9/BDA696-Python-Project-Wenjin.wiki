@@ -16,9 +16,10 @@ In this project, I try to predict if the home team will win a given game. So thi
 
 The project has been wrapped up in containers which include:
 
-SQL script to extract needed data from "Baseball" database
-several Python scripts to run necessary analysis 
-requirements.txt to download necessary Python libraries
+* SQL script to extract needed data from "Baseball" database
+* several Python scripts to run necessary analysis 
+* requirements.txt to download necessary Python libraries
+* command file, Dockerfile and docker-compose to set up docker container
 
 
 
